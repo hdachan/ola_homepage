@@ -811,7 +811,7 @@ h2.features-title { text-align: center; font-size: clamp(24px, 2.4vw, 34px); col
   .hero-tagline { left: 0; top: -4px; font-size: 11px; }
   .hero-card-logo img { height: 30px; }
   .hero-headline { font-size: 26px; }
-  .btn-wrap .btn { width: 195px; min-width: 0; height: 50px; font-size: 14px; }
+  .btn-wrap .btn { width: auto; min-width: 195px; height: 50px; padding: 0 24px; font-size: 14px; white-space: nowrap; } /* 문구가 길어도 한 줄 유지 */
   .art-stetho, .btn-wrap .art-clock { display: none; } /* 모바일에서는 청진기·시계 그림 숨김 */
   .hero-sub { top: 13px; font-size: 13px; }
 }

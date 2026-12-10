@@ -63,7 +63,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  보험료 조회 및 가입
+                  연간 보험료 조회 및 가입
                 </a>
                 <img className="art-stetho" src="/stethoscope.png" alt="" aria-hidden="true" />
               </div>

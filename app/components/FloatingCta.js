@@ -10,8 +10,8 @@ export default function FloatingCta() {
       href={JOIN_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="보험료 조회 및 가입"
-      title="보험료 조회 및 가입"
+      aria-label="연간 보험료 조회 및 가입"
+      title="연간 보험료 조회 및 가입"
       onTouchStart={() => {}} // 아이폰 사파리에서 누르는 동안(:active) 효과가 작동하도록
     >
       {/* 버튼 자체가 위에서 내려다본 프리스비: 두꺼운 테두리(림) + 안쪽 홈 + 빛 반사 */}

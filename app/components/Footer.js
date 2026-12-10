@@ -48,7 +48,7 @@ export default function Footer() {
           <address className="company">
             <p>
               주식회사 이마트 <span className="bar" />
-              대표자: 한채양
+              대표자: 김홍극
             </p>
             <p>
               서울특별시 중구 세종대로7길 37 (순화동) <span className="bar" />
